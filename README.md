@@ -4,13 +4,6 @@ ChronoSync is a forced-alignment-inspired pacing engine that turns a script plus
 
 It does not generate video. Instead, it helps an AI animation workflow pre-sync character states, camera shifts, reaction shots, and pacing suggestions before the creator manually reviews the timeline.
 
-## Live Demo
-
-Live demo link placeholder: `https://example.com/chronosync`
-
-## Screenshot
-
-Screenshot placeholder: `screenshots/chronosync-demo.png`
 
 ## Problem Statement
 
