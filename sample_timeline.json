@@ -1,0 +1,1240 @@
+{
+  "project_name": "ChronoSync Pacing Engine",
+  "duration_seconds": 54.63,
+  "scenes": [
+    {
+      "scene_id": "SCENE_001",
+      "location": "forest path",
+      "speakers": [
+        "Riya",
+        "Kabir",
+        "Mira"
+      ],
+      "start_time": 0.0,
+      "end_time": 12.03,
+      "dialogue_count": 3
+    },
+    {
+      "scene_id": "SCENE_002",
+      "location": "river bend",
+      "speakers": [
+        "Kabir",
+        "Riya",
+        "Mira"
+      ],
+      "start_time": 13.23,
+      "end_time": 32.97,
+      "dialogue_count": 3
+    },
+    {
+      "scene_id": "SCENE_003",
+      "location": "stone bridge",
+      "speakers": [
+        "Kabir",
+        "Riya",
+        "Mira"
+      ],
+      "start_time": 34.17,
+      "end_time": 46.28,
+      "dialogue_count": 3
+    },
+    {
+      "scene_id": "SCENE_004",
+      "location": "lantern clearing",
+      "speakers": [
+        "Kabir",
+        "Riya"
+      ],
+      "start_time": 47.48,
+      "end_time": 54.28,
+      "dialogue_count": 2
+    }
+  ],
+  "dialogue_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "dialogue_id": "SCENE_001_001",
+      "scene_id": "SCENE_001",
+      "location": "forest path",
+      "speaker": "Riya",
+      "emotion": "curious",
+      "start_time": 0.0,
+      "end_time": 2.48,
+      "duration": 2.48,
+      "word_count": 6,
+      "text": "Where did that glowing butterfly go"
+    },
+    {
+      "block_id": "BLOCK_002",
+      "dialogue_id": "SCENE_001_002",
+      "scene_id": "SCENE_001",
+      "location": "forest path",
+      "speaker": "Kabir",
+      "emotion": "worried",
+      "start_time": 2.83,
+      "end_time": 7.51,
+      "duration": 4.68,
+      "word_count": 12,
+      "text": "I think it went deeper into the forest We should be careful"
+    },
+    {
+      "block_id": "BLOCK_003",
+      "dialogue_id": "SCENE_001_003",
+      "scene_id": "SCENE_001",
+      "location": "forest path",
+      "speaker": "Mira",
+      "emotion": "surprised",
+      "start_time": 7.86,
+      "end_time": 12.03,
+      "duration": 4.17,
+      "word_count": 11,
+      "text": "Wait look at the moss It is pulsing like a map"
+    },
+    {
+      "block_id": "BLOCK_004",
+      "dialogue_id": "SCENE_002_004",
+      "scene_id": "SCENE_002",
+      "location": "river bend",
+      "speaker": "Kabir",
+      "emotion": "confused",
+      "start_time": 13.23,
+      "end_time": 19.68,
+      "duration": 6.45,
+      "word_count": 17,
+      "text": "A map In moss That makes no sense but I can see the trail of light now"
+    },
+    {
+      "block_id": "BLOCK_005",
+      "dialogue_id": "SCENE_002_005",
+      "scene_id": "SCENE_002",
+      "location": "river bend",
+      "speaker": "Riya",
+      "emotion": "happy",
+      "start_time": 20.03,
+      "end_time": 23.32,
+      "duration": 3.29,
+      "word_count": 8,
+      "text": "Then let's follow it before the trail disappears"
+    },
+    {
+      "block_id": "BLOCK_006",
+      "dialogue_id": "SCENE_002_006",
+      "scene_id": "SCENE_002",
+      "location": "river bend",
+      "speaker": "Mira",
+      "emotion": "worried",
+      "start_time": 23.67,
+      "end_time": 32.97,
+      "duration": 9.3,
+      "word_count": 24,
+      "text": "If the path bends toward the old stone bridge we might need to slow down because the current and fog can hide a drop"
+    },
+    {
+      "block_id": "BLOCK_007",
+      "dialogue_id": "SCENE_003_007",
+      "scene_id": "SCENE_003",
+      "location": "stone bridge",
+      "speaker": "Kabir",
+      "emotion": "fearful",
+      "start_time": 34.17,
+      "end_time": 37.03,
+      "duration": 2.86,
+      "word_count": 7,
+      "text": "I heard something moving under the water"
+    },
+    {
+      "block_id": "BLOCK_008",
+      "dialogue_id": "SCENE_003_008",
+      "scene_id": "SCENE_003",
+      "location": "stone bridge",
+      "speaker": "Riya",
+      "emotion": "brave",
+      "start_time": 37.38,
+      "end_time": 39.7,
+      "duration": 2.32,
+      "word_count": 6,
+      "text": "It is only the river echoing"
+    },
+    {
+      "block_id": "BLOCK_009",
+      "dialogue_id": "SCENE_003_009",
+      "scene_id": "SCENE_003",
+      "location": "hidden clearing",
+      "speaker": "Mira",
+      "emotion": "curious",
+      "start_time": 40.05,
+      "end_time": 46.28,
+      "duration": 6.23,
+      "word_count": 16,
+      "text": "No there is a lantern ahead and it is brighter than anything we have seen tonight"
+    },
+    {
+      "block_id": "BLOCK_010",
+      "dialogue_id": "SCENE_004_010",
+      "scene_id": "SCENE_004",
+      "location": "lantern clearing",
+      "speaker": "Kabir",
+      "emotion": "surprised",
+      "start_time": 47.48,
+      "end_time": 50.38,
+      "duration": 2.9,
+      "word_count": 7,
+      "text": "That lantern is matching the butterfly's glow"
+    },
+    {
+      "block_id": "BLOCK_011",
+      "dialogue_id": "SCENE_004_011",
+      "scene_id": "SCENE_004",
+      "location": "lantern clearing",
+      "speaker": "Riya",
+      "emotion": "happy",
+      "start_time": 50.73,
+      "end_time": 54.28,
+      "duration": 3.55,
+      "word_count": 9,
+      "text": "So the forest was guiding us here all along"
+    }
+  ],
+  "tracks": {
+    "dialogue_track": [
+      {
+        "event_id": "BLOCK_001",
+        "scene_id": "SCENE_001",
+        "start_time": 0.0,
+        "end_time": 2.48,
+        "duration": 2.48,
+        "speaker": "Riya",
+        "emotion": "curious",
+        "text": "Where did that glowing butterfly go",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_002",
+        "scene_id": "SCENE_001",
+        "start_time": 2.83,
+        "end_time": 7.51,
+        "duration": 4.68,
+        "speaker": "Kabir",
+        "emotion": "worried",
+        "text": "I think it went deeper into the forest We should be careful",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_003",
+        "scene_id": "SCENE_001",
+        "start_time": 7.86,
+        "end_time": 12.03,
+        "duration": 4.17,
+        "speaker": "Mira",
+        "emotion": "surprised",
+        "text": "Wait look at the moss It is pulsing like a map",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_004",
+        "scene_id": "SCENE_002",
+        "start_time": 13.23,
+        "end_time": 19.68,
+        "duration": 6.45,
+        "speaker": "Kabir",
+        "emotion": "confused",
+        "text": "A map In moss That makes no sense but I can see the trail of light now",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_005",
+        "scene_id": "SCENE_002",
+        "start_time": 20.03,
+        "end_time": 23.32,
+        "duration": 3.29,
+        "speaker": "Riya",
+        "emotion": "happy",
+        "text": "Then let's follow it before the trail disappears",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_006",
+        "scene_id": "SCENE_002",
+        "start_time": 23.67,
+        "end_time": 32.97,
+        "duration": 9.3,
+        "speaker": "Mira",
+        "emotion": "worried",
+        "text": "If the path bends toward the old stone bridge we might need to slow down because the current and fog can hide a drop",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_007",
+        "scene_id": "SCENE_003",
+        "start_time": 34.17,
+        "end_time": 37.03,
+        "duration": 2.86,
+        "speaker": "Kabir",
+        "emotion": "fearful",
+        "text": "I heard something moving under the water",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_008",
+        "scene_id": "SCENE_003",
+        "start_time": 37.38,
+        "end_time": 39.7,
+        "duration": 2.32,
+        "speaker": "Riya",
+        "emotion": "brave",
+        "text": "It is only the river echoing",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_009",
+        "scene_id": "SCENE_003",
+        "start_time": 40.05,
+        "end_time": 46.28,
+        "duration": 6.23,
+        "speaker": "Mira",
+        "emotion": "curious",
+        "text": "No there is a lantern ahead and it is brighter than anything we have seen tonight",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_010",
+        "scene_id": "SCENE_004",
+        "start_time": 47.48,
+        "end_time": 50.38,
+        "duration": 2.9,
+        "speaker": "Kabir",
+        "emotion": "surprised",
+        "text": "That lantern is matching the butterfly's glow",
+        "type": "dialogue_block"
+      },
+      {
+        "event_id": "BLOCK_011",
+        "scene_id": "SCENE_004",
+        "start_time": 50.73,
+        "end_time": 54.28,
+        "duration": 3.55,
+        "speaker": "Riya",
+        "emotion": "happy",
+        "text": "So the forest was guiding us here all along",
+        "type": "dialogue_block"
+      }
+    ],
+    "character_state_track": [
+      {
+        "event_id": "STATE_0003",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 0.0,
+        "end_time": 1.88,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0005",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 0.0,
+        "end_time": 1.88,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0001",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 0.0,
+        "end_time": 2.48,
+        "state": "talking_curious",
+        "reason": "speaker starts line; emotion: curious"
+      },
+      {
+        "event_id": "STATE_0004",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 1.88,
+        "end_time": 2.48,
+        "state": "reaction_curious",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "STATE_0006",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 1.88,
+        "end_time": 2.48,
+        "state": "reaction_curious",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "STATE_0002",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 2.48,
+        "end_time": 2.83,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0007",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 2.83,
+        "end_time": 7.51,
+        "state": "talking_worried",
+        "reason": "speaker starts line; emotion: worried"
+      },
+      {
+        "event_id": "STATE_0011",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 2.83,
+        "end_time": 6.91,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0009",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 2.83,
+        "end_time": 6.91,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0012",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 6.91,
+        "end_time": 7.51,
+        "state": "reaction_concerned",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "STATE_0010",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 6.91,
+        "end_time": 7.51,
+        "state": "reaction_concerned",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "STATE_0008",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 7.51,
+        "end_time": 7.86,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0017",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 7.86,
+        "end_time": 11.43,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0013",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 7.86,
+        "end_time": 12.03,
+        "state": "talking_surprised",
+        "reason": "speaker starts line; emotion: surprised"
+      },
+      {
+        "event_id": "STATE_0015",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 7.86,
+        "end_time": 11.43,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0018",
+        "scene_id": "SCENE_001",
+        "character": "Kabir",
+        "start_time": 11.43,
+        "end_time": 12.03,
+        "state": "reaction_surprised",
+        "reason": "emotional beat detected: surprised"
+      },
+      {
+        "event_id": "STATE_0016",
+        "scene_id": "SCENE_001",
+        "character": "Riya",
+        "start_time": 11.43,
+        "end_time": 12.03,
+        "state": "reaction_surprised",
+        "reason": "emotional beat detected: surprised"
+      },
+      {
+        "event_id": "STATE_0014",
+        "scene_id": "SCENE_001",
+        "character": "Mira",
+        "start_time": 12.03,
+        "end_time": 13.23,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0019",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 13.23,
+        "end_time": 19.68,
+        "state": "talking_confused",
+        "reason": "speaker starts line; emotion: confused"
+      },
+      {
+        "event_id": "STATE_0023",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 13.23,
+        "end_time": 19.08,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0021",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 13.23,
+        "end_time": 19.08,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0024",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 19.08,
+        "end_time": 19.68,
+        "state": "reaction_confused",
+        "reason": "emotional beat detected: confused"
+      },
+      {
+        "event_id": "STATE_0022",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 19.08,
+        "end_time": 19.68,
+        "state": "reaction_confused",
+        "reason": "emotional beat detected: confused"
+      },
+      {
+        "event_id": "STATE_0020",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 19.68,
+        "end_time": 20.03,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0027",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 20.03,
+        "end_time": 22.72,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0029",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 20.03,
+        "end_time": 22.72,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0025",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 20.03,
+        "end_time": 23.32,
+        "state": "talking_happy",
+        "reason": "speaker starts line; emotion: happy"
+      },
+      {
+        "event_id": "STATE_0028",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 22.72,
+        "end_time": 23.32,
+        "state": "reaction_happy",
+        "reason": "emotional beat detected: happy"
+      },
+      {
+        "event_id": "STATE_0030",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 22.72,
+        "end_time": 23.32,
+        "state": "reaction_happy",
+        "reason": "emotional beat detected: happy"
+      },
+      {
+        "event_id": "STATE_0026",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 23.32,
+        "end_time": 23.67,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0035",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 23.67,
+        "end_time": 32.37,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0031",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 23.67,
+        "end_time": 32.97,
+        "state": "talking_worried",
+        "reason": "speaker starts line; emotion: worried"
+      },
+      {
+        "event_id": "STATE_0033",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 23.67,
+        "end_time": 32.37,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0036",
+        "scene_id": "SCENE_002",
+        "character": "Kabir",
+        "start_time": 32.37,
+        "end_time": 32.97,
+        "state": "reaction_concerned",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "STATE_0034",
+        "scene_id": "SCENE_002",
+        "character": "Riya",
+        "start_time": 32.37,
+        "end_time": 32.97,
+        "state": "reaction_concerned",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "STATE_0032",
+        "scene_id": "SCENE_002",
+        "character": "Mira",
+        "start_time": 32.97,
+        "end_time": 34.17,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0037",
+        "scene_id": "SCENE_003",
+        "character": "Kabir",
+        "start_time": 34.17,
+        "end_time": 37.03,
+        "state": "talking_fearful",
+        "reason": "speaker starts line; emotion: fearful"
+      },
+      {
+        "event_id": "STATE_0040",
+        "scene_id": "SCENE_003",
+        "character": "Mira",
+        "start_time": 34.17,
+        "end_time": 37.03,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0039",
+        "scene_id": "SCENE_003",
+        "character": "Riya",
+        "start_time": 34.17,
+        "end_time": 37.03,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0038",
+        "scene_id": "SCENE_003",
+        "character": "Kabir",
+        "start_time": 37.03,
+        "end_time": 37.38,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0043",
+        "scene_id": "SCENE_003",
+        "character": "Kabir",
+        "start_time": 37.38,
+        "end_time": 39.7,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0044",
+        "scene_id": "SCENE_003",
+        "character": "Mira",
+        "start_time": 37.38,
+        "end_time": 39.7,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0041",
+        "scene_id": "SCENE_003",
+        "character": "Riya",
+        "start_time": 37.38,
+        "end_time": 39.7,
+        "state": "talking_brave",
+        "reason": "speaker starts line; emotion: brave"
+      },
+      {
+        "event_id": "STATE_0042",
+        "scene_id": "SCENE_003",
+        "character": "Riya",
+        "start_time": 39.7,
+        "end_time": 40.05,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0049",
+        "scene_id": "SCENE_003",
+        "character": "Kabir",
+        "start_time": 40.05,
+        "end_time": 45.68,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0045",
+        "scene_id": "SCENE_003",
+        "character": "Mira",
+        "start_time": 40.05,
+        "end_time": 46.28,
+        "state": "talking_curious",
+        "reason": "speaker starts line; emotion: curious"
+      },
+      {
+        "event_id": "STATE_0047",
+        "scene_id": "SCENE_003",
+        "character": "Riya",
+        "start_time": 40.05,
+        "end_time": 45.68,
+        "state": "listening",
+        "reason": "listener state while Mira is speaking"
+      },
+      {
+        "event_id": "STATE_0050",
+        "scene_id": "SCENE_003",
+        "character": "Kabir",
+        "start_time": 45.68,
+        "end_time": 46.28,
+        "state": "reaction_curious",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "STATE_0048",
+        "scene_id": "SCENE_003",
+        "character": "Riya",
+        "start_time": 45.68,
+        "end_time": 46.28,
+        "state": "reaction_curious",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "STATE_0046",
+        "scene_id": "SCENE_003",
+        "character": "Mira",
+        "start_time": 46.28,
+        "end_time": 47.48,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0051",
+        "scene_id": "SCENE_004",
+        "character": "Kabir",
+        "start_time": 47.48,
+        "end_time": 50.38,
+        "state": "talking_surprised",
+        "reason": "speaker starts line; emotion: surprised"
+      },
+      {
+        "event_id": "STATE_0053",
+        "scene_id": "SCENE_004",
+        "character": "Riya",
+        "start_time": 47.48,
+        "end_time": 49.78,
+        "state": "listening",
+        "reason": "listener state while Kabir is speaking"
+      },
+      {
+        "event_id": "STATE_0054",
+        "scene_id": "SCENE_004",
+        "character": "Riya",
+        "start_time": 49.78,
+        "end_time": 50.38,
+        "state": "reaction_surprised",
+        "reason": "emotional beat detected: surprised"
+      },
+      {
+        "event_id": "STATE_0052",
+        "scene_id": "SCENE_004",
+        "character": "Kabir",
+        "start_time": 50.38,
+        "end_time": 50.73,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      },
+      {
+        "event_id": "STATE_0057",
+        "scene_id": "SCENE_004",
+        "character": "Kabir",
+        "start_time": 50.73,
+        "end_time": 53.68,
+        "state": "listening",
+        "reason": "listener state while Riya is speaking"
+      },
+      {
+        "event_id": "STATE_0055",
+        "scene_id": "SCENE_004",
+        "character": "Riya",
+        "start_time": 50.73,
+        "end_time": 54.28,
+        "state": "talking_happy",
+        "reason": "speaker starts line; emotion: happy"
+      },
+      {
+        "event_id": "STATE_0058",
+        "scene_id": "SCENE_004",
+        "character": "Kabir",
+        "start_time": 53.68,
+        "end_time": 54.28,
+        "state": "reaction_happy",
+        "reason": "emotional beat detected: happy"
+      },
+      {
+        "event_id": "STATE_0056",
+        "scene_id": "SCENE_004",
+        "character": "Riya",
+        "start_time": 54.28,
+        "end_time": 54.63,
+        "state": "idle",
+        "reason": "speaker finished speaking"
+      }
+    ],
+    "camera_track": [
+      {
+        "event_id": "CAM_0002",
+        "scene_id": "SCENE_001",
+        "start_time": 0.0,
+        "end_time": 1.0,
+        "event_type": "establishing_shot",
+        "target": "forest path",
+        "reason": "start of new scene, establish location"
+      },
+      {
+        "event_id": "CAM_0003",
+        "scene_id": "SCENE_001",
+        "start_time": 0.0,
+        "end_time": 2.48,
+        "event_type": "speaker_closeup",
+        "target": "Riya",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0001",
+        "scene_id": "SCENE_001",
+        "start_time": 0.0,
+        "end_time": 0.75,
+        "event_type": "wide_scene_cut",
+        "target": "SCENE_001",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "CAM_0006",
+        "scene_id": "SCENE_001",
+        "start_time": 2.38,
+        "end_time": 3.63,
+        "event_type": "two_shot",
+        "target": "Riya + Kabir",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0004",
+        "scene_id": "SCENE_001",
+        "start_time": 2.58,
+        "end_time": 7.51,
+        "event_type": "speaker_closeup",
+        "target": "Kabir",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0007",
+        "scene_id": "SCENE_001",
+        "start_time": 7.41,
+        "end_time": 8.66,
+        "event_type": "two_shot",
+        "target": "Kabir + Mira",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0005",
+        "scene_id": "SCENE_001",
+        "start_time": 7.61,
+        "end_time": 12.03,
+        "event_type": "speaker_closeup",
+        "target": "Mira",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0008",
+        "scene_id": "SCENE_002",
+        "start_time": 12.73,
+        "end_time": 13.98,
+        "event_type": "wide_scene_cut",
+        "target": "SCENE_002",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "CAM_0009",
+        "scene_id": "SCENE_002",
+        "start_time": 13.23,
+        "end_time": 14.23,
+        "event_type": "establishing_shot",
+        "target": "river bend",
+        "reason": "start of new scene, establish location"
+      },
+      {
+        "event_id": "CAM_0010",
+        "scene_id": "SCENE_002",
+        "start_time": 13.23,
+        "end_time": 19.68,
+        "event_type": "speaker_closeup",
+        "target": "Kabir",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0011",
+        "scene_id": "SCENE_002",
+        "start_time": 16.13,
+        "end_time": 17.13,
+        "event_type": "reaction_cutaway",
+        "target": "listener",
+        "reason": "long dialogue line, add visual break for retention"
+      },
+      {
+        "event_id": "CAM_0015",
+        "scene_id": "SCENE_002",
+        "start_time": 19.58,
+        "end_time": 20.83,
+        "event_type": "two_shot",
+        "target": "Kabir + Riya",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0012",
+        "scene_id": "SCENE_002",
+        "start_time": 19.78,
+        "end_time": 23.32,
+        "event_type": "speaker_closeup",
+        "target": "Riya",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0016",
+        "scene_id": "SCENE_002",
+        "start_time": 23.22,
+        "end_time": 24.47,
+        "event_type": "two_shot",
+        "target": "Riya + Mira",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0013",
+        "scene_id": "SCENE_002",
+        "start_time": 23.42,
+        "end_time": 32.97,
+        "event_type": "speaker_closeup",
+        "target": "Mira",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0014",
+        "scene_id": "SCENE_002",
+        "start_time": 27.86,
+        "end_time": 28.86,
+        "event_type": "reaction_cutaway",
+        "target": "listener",
+        "reason": "long dialogue line, add visual break for retention"
+      },
+      {
+        "event_id": "CAM_0017",
+        "scene_id": "SCENE_003",
+        "start_time": 33.67,
+        "end_time": 34.92,
+        "event_type": "wide_scene_cut",
+        "target": "SCENE_003",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "CAM_0018",
+        "scene_id": "SCENE_003",
+        "start_time": 34.17,
+        "end_time": 35.17,
+        "event_type": "establishing_shot",
+        "target": "stone bridge",
+        "reason": "start of new scene, establish location"
+      },
+      {
+        "event_id": "CAM_0019",
+        "scene_id": "SCENE_003",
+        "start_time": 34.17,
+        "end_time": 37.03,
+        "event_type": "speaker_closeup",
+        "target": "Kabir",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0023",
+        "scene_id": "SCENE_003",
+        "start_time": 36.93,
+        "end_time": 38.18,
+        "event_type": "two_shot",
+        "target": "Kabir + Riya",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0020",
+        "scene_id": "SCENE_003",
+        "start_time": 37.13,
+        "end_time": 39.7,
+        "event_type": "speaker_closeup",
+        "target": "Riya",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0024",
+        "scene_id": "SCENE_003",
+        "start_time": 39.6,
+        "end_time": 40.85,
+        "event_type": "two_shot",
+        "target": "Riya + Mira",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0021",
+        "scene_id": "SCENE_003",
+        "start_time": 39.8,
+        "end_time": 46.28,
+        "event_type": "speaker_closeup",
+        "target": "Mira",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0022",
+        "scene_id": "SCENE_003",
+        "start_time": 42.85,
+        "end_time": 43.85,
+        "event_type": "reaction_cutaway",
+        "target": "listener",
+        "reason": "long dialogue line, add visual break for retention"
+      },
+      {
+        "event_id": "CAM_0025",
+        "scene_id": "SCENE_004",
+        "start_time": 46.98,
+        "end_time": 48.23,
+        "event_type": "wide_scene_cut",
+        "target": "SCENE_004",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "CAM_0026",
+        "scene_id": "SCENE_004",
+        "start_time": 47.48,
+        "end_time": 48.48,
+        "event_type": "establishing_shot",
+        "target": "lantern clearing",
+        "reason": "start of new scene, establish location"
+      },
+      {
+        "event_id": "CAM_0027",
+        "scene_id": "SCENE_004",
+        "start_time": 47.48,
+        "end_time": 50.38,
+        "event_type": "speaker_closeup",
+        "target": "Kabir",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      },
+      {
+        "event_id": "CAM_0029",
+        "scene_id": "SCENE_004",
+        "start_time": 50.28,
+        "end_time": 51.53,
+        "event_type": "two_shot",
+        "target": "Kabir + Riya",
+        "reason": "same-scene dialogue handoff, keep both characters in frame"
+      },
+      {
+        "event_id": "CAM_0028",
+        "scene_id": "SCENE_004",
+        "start_time": 50.48,
+        "end_time": 54.28,
+        "event_type": "speaker_closeup",
+        "target": "Riya",
+        "reason": "cut to active speaker 0.25 seconds before line starts"
+      }
+    ],
+    "pacing_track": [
+      {
+        "event_id": "PACE_0001",
+        "scene_id": "SCENE_001",
+        "start_time": 1.98,
+        "end_time": 2.48,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "PACE_0002",
+        "scene_id": "SCENE_001",
+        "start_time": 7.01,
+        "end_time": 7.51,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "PACE_0003",
+        "scene_id": "SCENE_001",
+        "start_time": 11.53,
+        "end_time": 12.03,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: surprised"
+      },
+      {
+        "event_id": "PACE_0004",
+        "scene_id": "SCENE_002",
+        "start_time": 12.98,
+        "end_time": 13.98,
+        "pacing_action": "scene_transition",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "PACE_0005",
+        "scene_id": "SCENE_002",
+        "start_time": 16.01,
+        "end_time": 16.91,
+        "pacing_action": "camera_push_in",
+        "reason": "long line broken to avoid static shot"
+      },
+      {
+        "event_id": "PACE_0006",
+        "scene_id": "SCENE_002",
+        "start_time": 19.18,
+        "end_time": 19.68,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: confused"
+      },
+      {
+        "event_id": "PACE_0007",
+        "scene_id": "SCENE_002",
+        "start_time": 22.82,
+        "end_time": 23.32,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: happy"
+      },
+      {
+        "event_id": "PACE_0008",
+        "scene_id": "SCENE_002",
+        "start_time": 27.87,
+        "end_time": 28.77,
+        "pacing_action": "camera_push_in",
+        "reason": "long line broken to avoid static shot"
+      },
+      {
+        "event_id": "PACE_0009",
+        "scene_id": "SCENE_002",
+        "start_time": 32.47,
+        "end_time": 32.97,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: worried"
+      },
+      {
+        "event_id": "PACE_0010",
+        "scene_id": "SCENE_003",
+        "start_time": 33.92,
+        "end_time": 34.92,
+        "pacing_action": "scene_transition",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "PACE_0011",
+        "scene_id": "SCENE_003",
+        "start_time": 36.53,
+        "end_time": 37.03,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: fearful"
+      },
+      {
+        "event_id": "PACE_0012",
+        "scene_id": "SCENE_003",
+        "start_time": 42.71,
+        "end_time": 43.61,
+        "pacing_action": "camera_push_in",
+        "reason": "long line broken to avoid static shot"
+      },
+      {
+        "event_id": "PACE_0013",
+        "scene_id": "SCENE_003",
+        "start_time": 45.78,
+        "end_time": 46.28,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: curious"
+      },
+      {
+        "event_id": "PACE_0014",
+        "scene_id": "SCENE_004",
+        "start_time": 47.23,
+        "end_time": 48.23,
+        "pacing_action": "scene_transition",
+        "reason": "scene changed, visual reset suggested"
+      },
+      {
+        "event_id": "PACE_0015",
+        "scene_id": "SCENE_004",
+        "start_time": 49.88,
+        "end_time": 50.38,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: surprised"
+      },
+      {
+        "event_id": "PACE_0016",
+        "scene_id": "SCENE_004",
+        "start_time": 53.78,
+        "end_time": 54.28,
+        "pacing_action": "insert_reaction_shot",
+        "reason": "emotional beat detected: happy"
+      }
+    ]
+  }
+}
